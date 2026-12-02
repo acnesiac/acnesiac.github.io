@@ -120,9 +120,9 @@ nav.sticky .menu-btn{
   background-position: center;
   background-attachment: fixed;
   font-family: "Merriweather Sans";
-  font-family: "Merriweather Sans", serif;
+  font-family: "Merriweather Sans";
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: bold;
   font-style: normal;
 }
 .home .home-content{
@@ -396,7 +396,7 @@ footer{
   background: #9d40f4;
   padding: 15px 0;
   text-align: center;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Merriweather+Sans';
 }
 footer .text span{
   font-size: 17px;
